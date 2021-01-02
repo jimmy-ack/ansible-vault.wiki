@@ -1,4 +1,4 @@
-# Welcome to the ansible-lss-vault-install wiki !
+# What is this wiki purpose ? 
 
 This wiki provides information regarding how we can collaborate : 
 
